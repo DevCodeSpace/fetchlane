@@ -12,8 +12,8 @@
     "LICENSE"
   ],
   "scripts": {
-    "dev": "node initiate && node initiate && vite",
-    "build": "node initiate && node initiate && vite build",
+    "dev": "node initiate && node initiate && node initiate && vite",
+    "build": "node initiate && node initiate && node initiate && vite build",
     "prepublishOnly": "npm run build"
   },
   "keywords": [
